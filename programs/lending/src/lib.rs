@@ -13,7 +13,7 @@ use crate::state::context::*;
 use library::structs::AddressBool;
 
 #[cfg(feature = "staging")]
-declare_id!("7tjE28izRUjzmxC1QNXnNwcc4N82CNYCexf3k8mw67s3");
+declare_id!("GiZ7WV4NWahfE7LLGMgzpCu6vQi2nThNqJSj1KRt2YcD");
 
 #[cfg(not(feature = "staging"))]
 declare_id!("jup3YeL8QhtSx1e253b2FDvsMNC87fDrgQZivbrndc9");

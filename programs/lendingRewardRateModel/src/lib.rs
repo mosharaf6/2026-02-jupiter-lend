@@ -16,7 +16,7 @@ use library::structs::AddressBool;
 use library::token::check_for_token_extensions_only_mint;
 
 #[cfg(feature = "staging")]
-declare_id!("68LHLkpgjAvo6Lgd9FT6KYEX4FWn1911EohSXxHYMFjc");
+declare_id!("6jir5Sf32iWjQXYQ934BVJDxZhePAdF33ySmnVph8xoo");
 
 #[cfg(not(feature = "staging"))]
 declare_id!("jup7TthsMgcR9Y3L277b8Eo9uboVSmu1utkuXHNUKar");
